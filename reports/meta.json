@@ -52,24 +52,24 @@
   "review_sha256": "36dbaced73c24886823f973acf52faeb7d2291ce90763810c4e1dc73de7b39be",
   "sources": {
     "facebook": {
-      "commit": "5f39b26c07d316fe9fcb7cda29a62b3f86c16273",
+      "commit": "929dd312c5623cffd099c09e3a9b771a8641cbbe",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5f39b26c07d316fe9fcb7cda29a62b3f86c16273/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/929dd312c5623cffd099c09e3a9b771a8641cbbe/data/facebook"
     },
     "instagram": {
-      "commit": "5f39b26c07d316fe9fcb7cda29a62b3f86c16273",
+      "commit": "929dd312c5623cffd099c09e3a9b771a8641cbbe",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5f39b26c07d316fe9fcb7cda29a62b3f86c16273/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/929dd312c5623cffd099c09e3a9b771a8641cbbe/data/instagram"
     },
     "sukka": {
-      "commit": "00c58d2205eaa5990a365f2c19460d50fe3421a4",
-      "sha256": "e25c537e65d9ceb738677f44a3546c7cf90089028682f1cd807d06051ff6720e",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/00c58d2205eaa5990a365f2c19460d50fe3421a4/Source/non_ip/global.conf"
+      "commit": "caf974eca8c858e62a8292517aa21df646b42f38",
+      "sha256": "fd1b4d08044edf0270463a7bd70120793882afb74e60923a35379db969cf5170",
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/caf974eca8c858e62a8292517aa21df646b42f38/Source/non_ip/global.conf"
     },
     "whatsapp": {
-      "commit": "5f39b26c07d316fe9fcb7cda29a62b3f86c16273",
+      "commit": "929dd312c5623cffd099c09e3a9b771a8641cbbe",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5f39b26c07d316fe9fcb7cda29a62b3f86c16273/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/929dd312c5623cffd099c09e3a9b771a8641cbbe/data/whatsapp"
     }
   },
   "sukka_selection": {
