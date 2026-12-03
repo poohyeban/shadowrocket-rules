@@ -52,24 +52,24 @@
   "review_sha256": "36dbaced73c24886823f973acf52faeb7d2291ce90763810c4e1dc73de7b39be",
   "sources": {
     "facebook": {
-      "commit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
+      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/f3813aaebe12433cbbe0489cdc0fdec72e677aa7/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/facebook"
     },
     "instagram": {
-      "commit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
+      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/f3813aaebe12433cbbe0489cdc0fdec72e677aa7/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/instagram"
     },
     "sukka": {
-      "commit": "064d26adb4b17d25081c16bbfbf0b685e18fa3ad",
+      "commit": "2bf4e2d7d261bfd10aa52a577920e017de73699c",
       "sha256": "25a95bdb064db8db689e4b7e816d2b92ed01fa535a2fc686d9f27f26255e312e",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/064d26adb4b17d25081c16bbfbf0b685e18fa3ad/Source/non_ip/global.conf"
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/2bf4e2d7d261bfd10aa52a577920e017de73699c/Source/non_ip/global.conf"
     },
     "whatsapp": {
-      "commit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
+      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/f3813aaebe12433cbbe0489cdc0fdec72e677aa7/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/whatsapp"
     }
   },
   "sukka_selection": {

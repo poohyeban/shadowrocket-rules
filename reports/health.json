@@ -51,10 +51,10 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 198413,
-      "sha256": "2a59732ae0426da34edb1352a59d28ccd60ccf4acedab00e6f3aa0ff3cab0e5b",
+      "rules": 198265,
+      "sha256": "b6d301cad019588cf7a627326ab390c4b55a050ed8e915096e3b4c04a0437d0b",
       "types": {
-        "DOMAIN-SUFFIX": 198413
+        "DOMAIN-SUFFIX": 198265
       }
     },
     "China/China-NoResolve.list": {
@@ -62,11 +62,11 @@
         "4": 7950,
         "6": 11755
       },
-      "rules": 26540,
-      "sha256": "0359d26e8f515acac6c500c0e7d83db45bb85dcdfae57aa502fd7f46912027ab",
+      "rules": 26552,
+      "sha256": "8a393c63b34a5d7f7e3cafdcf9a42fdcc2c9ef1641a0b362c7e9f632904ae1f2",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6791,
+        "DOMAIN-SUFFIX": 6803,
         "IP-CIDR": 19705
       }
     },
@@ -75,11 +75,11 @@
         "4": 7950,
         "6": 11755
       },
-      "rules": 26540,
-      "sha256": "04fed74c636a6d136e8e29a870071438ebc423b86c5897b911190a177f8248b1",
+      "rules": 26552,
+      "sha256": "002f276649eb62e81ae7661b4a2291c6e717617d542563083d30a65c63bb24ea",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6791,
+        "DOMAIN-SUFFIX": 6803,
         "IP-CIDR": 19705
       }
     },
@@ -107,11 +107,11 @@
     },
     "China/Sources/China-v2fly-Domain.list": {
       "ip_versions": {},
-      "rules": 6835,
-      "sha256": "d25f08c92c6eaf47e3d05996d6467c78d7202abb0d3425e98b44f265f77d1a65",
+      "rules": 6847,
+      "sha256": "3b58a52ee776a5f9a768b105de78e63ec3b2a593cd535dbcb66a3a40887c710d",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6791
+        "DOMAIN-SUFFIX": 6803
       }
     },
     "Claude/Claude-NoResolve.list": {
