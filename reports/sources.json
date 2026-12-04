@@ -10,11 +10,11 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 4877394,
-      "sha256": "f16582af91d2f908d1d50a94b99d633cb067c7e4f2de26d3691f9d2bc83d35d8",
+      "bytes": 4882113,
+      "sha256": "c1820aacfda252b8084f5a47cd08659c823ad670acd00ca1fbb5b6129f6d2f29",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-03T20:11:44.229Z"
+        "! Last modified: 2026-12-04T10:09:41.087Z"
       ]
     },
     "asn-database": {
@@ -62,9 +62,9 @@
     },
     "meta-sukka": {
       "bytes": 34723,
-      "commit": "2bf4e2d7d261bfd10aa52a577920e017de73699c",
+      "commit": "c97e891240dc50787c7faf95c95812cf214d4381",
       "sha256": "25a95bdb064db8db689e4b7e816d2b92ed01fa535a2fc686d9f27f26255e312e",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/2bf4e2d7d261bfd10aa52a577920e017de73699c/Source/non_ip/global.conf"
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/c97e891240dc50787c7faf95c95812cf214d4381/Source/non_ip/global.conf"
     },
     "meta-whatsapp": {
       "bytes": 303,
