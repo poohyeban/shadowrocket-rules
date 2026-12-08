@@ -10,31 +10,31 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 4903185,
-      "sha256": "94c03314fcf34933db066af898cdc7e45fc80d0c000dd1887d4b3d055875f094",
+      "bytes": 4941194,
+      "sha256": "172140142e73028c9859e65684afc5b3fcf71e0f816c4405cf60925d181bf640",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-07T02:14:42.494Z"
+        "! Last modified: 2026-12-08T04:11:21.831Z"
       ]
     },
     "asn-database": {
-      "build_time": "2026-12-04T08:15:09+00:00",
-      "bytes": 9102146,
+      "build_time": "2026-12-07T08:15:21+00:00",
+      "bytes": 9072552,
       "database_type": "GeoLite2-ASN",
-      "sha256": "96c4f9f64afbac1d3584fa6a31e522a1d0ff79aa76964e69e3c98106ffaa6f39",
+      "sha256": "e7be72c17c70934e3b3fa8fd0d6a2f463ae264b5baaaa67ce18081cce8a6446b",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "chatgpt-voice": {
-      "bytes": 21770,
-      "creation_time": "2026-12-05T21:31:16.426066+00:00",
-      "sha256": "be310fd0d82216f48c9a2b61b5cf339bd07b11c7cc0e95bf331ab71b14358135",
+      "bytes": 30615,
+      "creation_time": "2026-12-08T00:33:20.149799+00:00",
+      "sha256": "79153c81aef617d9d80cd9b99b290e0db0b5ca71684286c2b46f91ecff6fd88b",
       "url": "https://openai.com/chatgpt-voice.json"
     },
     "china-country": {
-      "build_time": "2026-12-01T07:31:44+00:00",
-      "bytes": 3434397,
+      "build_time": "2026-12-04T21:59:31+00:00",
+      "bytes": 3432868,
       "database_type": "GeoLite2-Country",
-      "sha256": "6d0ac0a7716a1c1487b9fe4a4aeae9069bc3c19ba9bdae73999cc5342f71c50f",
+      "sha256": "d03d599838f0f3c6e10f0784882a63c990b0b78f57f5d1fbafb421f5a92908ec",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "china-domains": {
