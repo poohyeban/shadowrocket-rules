@@ -62,9 +62,9 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/instagram"
     },
     "sukka": {
-      "commit": "113b673c49d9cbca97e4d1bcda02b106cc56ca02",
+      "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
       "sha256": "25a95bdb064db8db689e4b7e816d2b92ed01fa535a2fc686d9f27f26255e312e",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/113b673c49d9cbca97e4d1bcda02b106cc56ca02/Source/non_ip/global.conf"
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/29005b65d6727d17c4fc30672389fcecaace9e75/Source/non_ip/global.conf"
     },
     "whatsapp": {
       "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
