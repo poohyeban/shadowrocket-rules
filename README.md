@@ -18,9 +18,11 @@ upstream rule is representable or that every runtime behavior has been tested.
 ## Quick Start
 
 For most configurations, use the `no-resolve` variants for China, OpenAI and Claude,
-plus the AdGuard hostname ruleset:
+along with the Google and AdGuard domain rulesets. Place Google above China so
+overlapping domains such as `google.cn` use the Google policy.
 
 ```ini
+RULE-SET,https://raw.githubusercontent.com/poohyeban/shadowrocket-rules/main/rules/Google/Google.list,Google
 RULE-SET,https://raw.githubusercontent.com/poohyeban/shadowrocket-rules/main/rules/China/China-NoResolve.list,China
 RULE-SET,https://raw.githubusercontent.com/poohyeban/shadowrocket-rules/main/rules/OpenAI/OpenAI-NoResolve.list,OpenAI
 RULE-SET,https://raw.githubusercontent.com/poohyeban/shadowrocket-rules/main/rules/Claude/Claude-NoResolve.list,Claude
@@ -99,6 +101,19 @@ python -m scripts.build_meta --offline
   the same domain and IP sets, but every IPv4 and IPv6 `IP-CIDR` rule carries
   `no-resolve`.
 
+### Google
+
+[`rules/Google/Google.list`](rules/Google/Google.list) uses the same v2fly
+`data/google` category tree as `singbox-rules`. The build resolves every
+`include:` from a single upstream archive, retaining CN and ads entries along
+with included services such as YouTube, Firebase and Google Play.
+
+The ruleset contains domains only. The converter records regexps it cannot
+express exactly in [`reports/google.json`](reports/google.json), along with
+the archive digest and resolved categories. The two skipped regexps in the
+current snapshot match subdomains already covered by `googlevideo.com` and
+`xn--ngstr-lra8j.com` suffix rules.
+
 ### OpenAI
 
 - [`rules/OpenAI/OpenAI.list`](rules/OpenAI/OpenAI.list) combines OpenAI-related
@@ -156,6 +171,9 @@ rules/
 │       ├── China-v2fly-Domain.list
 │       ├── China-GeoIP.list
 │       └── China-GeoIP-NoResolve.list
+│
+├── Google/
+│   └── Google.list
 │
 ├── OpenAI/
 │   ├── OpenAI.list
@@ -593,9 +611,9 @@ Each run:
 3. downloads the configured machine-readable upstream sources with retries and
    non-empty checks;
 4. converts and validates individual source files;
-5. builds China, OpenAI and Claude aggregates;
+5. builds China, OpenAI and Claude aggregates and the standalone Google list;
 6. validates regular/`no-resolve` equivalence;
-7. verifies offline rebuilds for Meta and Claude, records source digests and versions,
+7. verifies offline rebuilds for Google, Meta and Claude, records source digests and versions,
    and audits every published list before staging only `rules/` and `reports/`; and
 8. commits and pushes only when generated rule content changed.
 

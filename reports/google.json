@@ -1,0 +1,44 @@
+{
+  "categories": [
+    "android",
+    "blogspot",
+    "dart",
+    "fastlane",
+    "firebase",
+    "flutter",
+    "golang",
+    "google",
+    "google-deepmind",
+    "google-play",
+    "google-registry",
+    "google-scholar",
+    "google-trust-services",
+    "googlefcm",
+    "kaggle",
+    "opensourceinsights",
+    "polymer",
+    "v8",
+    "youtube"
+  ],
+  "domain_count": 1124,
+  "outputs": {
+    "Google/Google.list": "6b7fc2a3d73370b50ba5c257c6b137ad02b6128ae3f32b82c51afcd4d02185e1"
+  },
+  "skipped": [
+    {
+      "line": 872,
+      "reason": "unsafe-regexp: unbounded quantifier is unsupported",
+      "source_rule": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$ @cn"
+    },
+    {
+      "line": 873,
+      "reason": "unsafe-regexp: unbounded quantifier is unsupported",
+      "source_rule": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$ @cn"
+    }
+  ],
+  "source": {
+    "bytes": 628351,
+    "sha256": "47e2a353eef987f5e0c877e11eeb4762dde68e707dae55e8045d464f95db0d30",
+    "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
+  }
+}

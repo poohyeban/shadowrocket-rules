@@ -197,6 +197,15 @@
         "DOMAIN-SUFFIX": 396
       }
     },
+    "Google/Google.list": {
+      "ip_versions": {},
+      "rules": 1124,
+      "sha256": "6b7fc2a3d73370b50ba5c257c6b137ad02b6128ae3f32b82c51afcd4d02185e1",
+      "types": {
+        "DOMAIN": 239,
+        "DOMAIN-SUFFIX": 885
+      }
+    },
     "Instagram/Instagram.list": {
       "ip_versions": {},
       "rules": 73,

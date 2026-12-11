@@ -35,7 +35,7 @@ def audit(root: Path = ROOT):
         name = path.relative_to(root / "rules").as_posix()
         inventory[name], files[name] = audit_file(path)
         service = name.split("/")[0]
-        if service in {*SERVICES, "AdGuard"} and any(
+        if service in {*SERVICES, "AdGuard", "Google"} and any(
             rule.split(",")[0] not in DOMAIN_TYPES for rule in inventory[name]
         ):
             raise RuleValidationError(f"{path}: expected a domain-only ruleset")
@@ -47,6 +47,7 @@ def audit(root: Path = ROOT):
 
     aggregates = {}
     required("AdGuard/Ad-Domain.list")
+    required("Google/Google.list")
     for service, domain_sources, ip_sources in (
         ("China", ("China-v2fly-Domain",), ("China-GeoIP",)),
         ("OpenAI", ("OpenAI-v2fly", "OpenAI-Official-Domain"),
@@ -88,9 +89,9 @@ def audit(root: Path = ROOT):
             validate_pair(root / "rules" / regular, root / "rules" / name)
             pairs.append([regular, name])
 
-    for report_name in ("meta", "claude"):
+    for report_name, services in (("meta", set(SERVICES)), ("claude", {"Claude"}),
+                                  ("google", {"Google"})):
         report = json.loads((root / f"reports/{report_name}.json").read_text(encoding="utf-8"))
-        services = set(SERVICES) if report_name == "meta" else {"Claude"}
         expected_outputs = {name for name in inventory if name.split("/")[0] in services}
         if set(report["outputs"]) != expected_outputs:
             raise RuleValidationError(f"Provenance output inventory mismatch: {report_name}")

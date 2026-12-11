@@ -56,6 +56,20 @@ jobs:
           python -m scripts.build_meta --offline
           sha256sum --check build/meta-first.sha256
 
+      - name: Download v2fly Google category archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            --connect-timeout 20 --max-time 180 \
+            --output build/google-v2fly.zip \
+            https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master
+
+      - name: Generate Google rules and verify offline rebuild
+        run: |
+          python -m scripts.build_google
+          sha256sum rules/Google/Google.list reports/google.json > build/google-first.sha256
+          python -m scripts.build_google
+          sha256sum --check build/google-first.sha256
+
       # =========================
       # China Domain
       # =========================

@@ -8,6 +8,7 @@ from pathlib import Path
 import maxminddb
 
 from .build_claude import SOURCES as CLAUDE_SOURCES
+from .build_google import ARCHIVE_NAME as GOOGLE_ARCHIVE_NAME, SOURCE_URL as GOOGLE_SOURCE_URL
 from .build_meta import SOURCES as META_SOURCES
 from .convert_asn import extract_asn_networks
 from .convert_openai_voice import load_voice_data
@@ -16,6 +17,7 @@ from .source_utils import pinned_inputs, sha
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = {
     "china-domains": ("cn.txt", "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"),
+    "google-domains": (GOOGLE_ARCHIVE_NAME, GOOGLE_SOURCE_URL),
     "openai-domains": ("openai-v2fly.txt", "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai"),
     "china-country": ("GeoLite2-Country.mmdb", "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"),
     "asn-database": ("GeoLite2-ASN.mmdb", "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"),
@@ -46,6 +48,9 @@ def audit(root: Path = ROOT):
             entry["version_headers"] = [line for line in data.decode("utf-8-sig").splitlines()[:20]
                                         if line.startswith(("! Version:", "! TimeUpdated:", "! Last modified:"))]
         sources[name] = entry
+    google = json.loads((root / "reports/google.json").read_text(encoding="utf-8"))
+    if google["source"] != sources["google-domains"]:
+        raise ValueError("Build provenance differs from downloaded sources: google")
     for group, configured in (("meta", META_SOURCES), ("claude", CLAUDE_SOURCES)):
         raw, manifest = pinned_inputs(configured, root / "build" / group, offline=True)
         report = json.loads((root / f"reports/{group}.json").read_text(encoding="utf-8"))

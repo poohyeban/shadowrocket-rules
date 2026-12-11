@@ -12,7 +12,8 @@ from scripts.source_utils import sha
 
 class PublishedRuleAuditTests(unittest.TestCase):
     def fixture(self, root):
-        outputs = {"AdGuard/Ad-Domain.list": "DOMAIN-SUFFIX,ads.example\n"}
+        outputs = {"AdGuard/Ad-Domain.list": "DOMAIN-SUFFIX,ads.example\n",
+                   "Google/Google.list": "DOMAIN-SUFFIX,google.example\n"}
         for service, domains, networks in (
             ("China", ("China-v2fly-Domain",), ("China-GeoIP",)),
             ("OpenAI", ("OpenAI-v2fly", "OpenAI-Official-Domain"),
@@ -36,7 +37,8 @@ class PublishedRuleAuditTests(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(data)
         (root / "reports").mkdir()
-        for name, services in (("meta", {"Facebook", "Instagram", "WhatsApp"}), ("claude", {"Claude"})):
+        for name, services in (("meta", {"Facebook", "Instagram", "WhatsApp"}),
+                               ("claude", {"Claude"}), ("google", {"Google"})):
             report = {"outputs": {path: sha(data.encode()) for path, data in outputs.items()
                                   if path.split("/")[0] in services}}
             (root / f"reports/{name}.json").write_text(json.dumps(report))
