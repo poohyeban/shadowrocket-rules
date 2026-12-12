@@ -51,10 +51,10 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 202232,
-      "sha256": "b31ae54f3a80d5c4b73217b7381d7e89e509bd6f47531ba6f3bf7d30afa88f9b",
+      "rules": 202477,
+      "sha256": "3a22214ffd157d220b8f2959046029fd654ca62f675aafd57ffd267d0e9f6cbc",
       "types": {
-        "DOMAIN-SUFFIX": 202232
+        "DOMAIN-SUFFIX": 202477
       }
     },
     "China/China-NoResolve.list": {
@@ -199,11 +199,11 @@
     },
     "Google/Google.list": {
       "ip_versions": {},
-      "rules": 1124,
-      "sha256": "6b7fc2a3d73370b50ba5c257c6b137ad02b6128ae3f32b82c51afcd4d02185e1",
+      "rules": 1131,
+      "sha256": "051254504800cc646200ad5e8a35db566d6d53bb853eadec37c994a40e044748",
       "types": {
-        "DOMAIN": 239,
-        "DOMAIN-SUFFIX": 885
+        "DOMAIN": 245,
+        "DOMAIN-SUFFIX": 886
       }
     },
     "Instagram/Instagram.list": {
@@ -232,28 +232,28 @@
     },
     "OpenAI/OpenAI-NoResolve.list": {
       "ip_versions": {
-        "4": 874
+        "4": 862
       },
-      "rules": 915,
-      "sha256": "0bbc437ddcecc5699e5cc7374db252bc4be1957707d56b0f8c661441214edcef",
+      "rules": 903,
+      "sha256": "872a628534bb764377f61d837ce1fb02bab0c716aea46266e09a8e1e94e2860a",
       "types": {
         "DOMAIN": 19,
         "DOMAIN-SUFFIX": 16,
         "DOMAIN-WILDCARD": 6,
-        "IP-CIDR": 874
+        "IP-CIDR": 862
       }
     },
     "OpenAI/OpenAI.list": {
       "ip_versions": {
-        "4": 874
+        "4": 862
       },
-      "rules": 915,
-      "sha256": "a43e466e152ad98f65b45c87599e6daed8f3dfd02aa79a9568aa766a2643700b",
+      "rules": 903,
+      "sha256": "00826c075532db0e000ba4d79cac41e1e562e98bcb1a1e91a7057b39fc984f7f",
       "types": {
         "DOMAIN": 19,
         "DOMAIN-SUFFIX": 16,
         "DOMAIN-WILDCARD": 6,
-        "IP-CIDR": 874
+        "IP-CIDR": 862
       }
     },
     "OpenAI/Sources/OpenAI-ASN-IP-NoResolve.list": {
@@ -287,22 +287,22 @@
     },
     "OpenAI/Sources/OpenAI-Voice-IP-NoResolve.list": {
       "ip_versions": {
-        "4": 871
+        "4": 859
       },
-      "rules": 871,
-      "sha256": "aa3b7c797285a0528e5e66f69ed0f107a3bcf91f379939a6e8e252b62a0a4c91",
+      "rules": 859,
+      "sha256": "ab4c81b767b6645949c6d5a15dd84f3dbad63f3939383176ed447da0b9380c6b",
       "types": {
-        "IP-CIDR": 871
+        "IP-CIDR": 859
       }
     },
     "OpenAI/Sources/OpenAI-Voice-IP.list": {
       "ip_versions": {
-        "4": 871
+        "4": 859
       },
-      "rules": 871,
-      "sha256": "666453086c45d764817e03638ec4dcf874c1ab76bb2dc37275f2ace85439202c",
+      "rules": 859,
+      "sha256": "c0b9afa1f6199cf77e0a99645793f872317379cd1a6932856e28353ca17f8b41",
       "types": {
-        "IP-CIDR": 871
+        "IP-CIDR": 859
       }
     },
     "OpenAI/Sources/OpenAI-v2fly.list": {

@@ -10,11 +10,11 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 4970632,
-      "sha256": "8109f913476d378d8b992a66c29e7efb115cbb359c3bb5c76d60953796a98e5a",
+      "bytes": 4976138,
+      "sha256": "02136c10f9383c310a7b7c9b8e607bebca48ff20025ce1aed740d326a06f5c1b",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-11T14:11:42.499Z"
+        "! Last modified: 2026-12-12T08:13:38.369Z"
       ]
     },
     "asn-database": {
@@ -25,9 +25,9 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "chatgpt-voice": {
-      "bytes": 31410,
-      "creation_time": "2026-12-09T18:33:43.854133+00:00",
-      "sha256": "dd3248ce625cb90bfac948baa91b53c078f74142e14aa13695177f2ba2e36f1d",
+      "bytes": 30976,
+      "creation_time": "2026-12-11T18:32:40.905095+00:00",
+      "sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf",
       "url": "https://openai.com/chatgpt-voice.json"
     },
     "china-country": {
@@ -44,26 +44,26 @@
     },
     "claude-anthropic": {
       "bytes": 494,
-      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/af726614e140010acaafbc8f2c26899ba048de1e/data/anthropic"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/anthropic"
     },
     "google-domains": {
-      "bytes": 628351,
-      "sha256": "47e2a353eef987f5e0c877e11eeb4762dde68e707dae55e8045d464f95db0d30",
+      "bytes": 628390,
+      "sha256": "eb501c75dd886db960339e7da6b601c567cea721b5d806b97c6e1e301fca969a",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "meta-facebook": {
       "bytes": 6391,
-      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/af726614e140010acaafbc8f2c26899ba048de1e/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/facebook"
     },
     "meta-instagram": {
       "bytes": 1326,
-      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/af726614e140010acaafbc8f2c26899ba048de1e/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/instagram"
     },
     "meta-sukka": {
       "bytes": 34723,
@@ -73,9 +73,9 @@
     },
     "meta-whatsapp": {
       "bytes": 303,
-      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/af726614e140010acaafbc8f2c26899ba048de1e/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/whatsapp"
     },
     "openai-domains": {
       "bytes": 885,

@@ -20,25 +20,25 @@
     "v8",
     "youtube"
   ],
-  "domain_count": 1124,
+  "domain_count": 1131,
   "outputs": {
-    "Google/Google.list": "6b7fc2a3d73370b50ba5c257c6b137ad02b6128ae3f32b82c51afcd4d02185e1"
+    "Google/Google.list": "051254504800cc646200ad5e8a35db566d6d53bb853eadec37c994a40e044748"
   },
   "skipped": [
     {
-      "line": 872,
+      "line": 879,
       "reason": "unsafe-regexp: unbounded quantifier is unsupported",
       "source_rule": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$ @cn"
     },
     {
-      "line": 873,
+      "line": 880,
       "reason": "unsafe-regexp: unbounded quantifier is unsupported",
       "source_rule": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$ @cn"
     }
   ],
   "source": {
-    "bytes": 628351,
-    "sha256": "47e2a353eef987f5e0c877e11eeb4762dde68e707dae55e8045d464f95db0d30",
+    "bytes": 628390,
+    "sha256": "eb501c75dd886db960339e7da6b601c567cea721b5d806b97c6e1e301fca969a",
     "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
   }
 }
