@@ -51,58 +51,58 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 202824,
-      "sha256": "f80540bb9cd65a55a734e64920767c550d5a1b03f97a1c703e2e8ea23ab30803",
+      "rules": 200586,
+      "sha256": "43dc57008da548046006bf98dcd7d4d7e9cab63e0bd49d52ba04321062e301b0",
       "types": {
-        "DOMAIN-SUFFIX": 202824
+        "DOMAIN-SUFFIX": 200586
       }
     },
     "China/China-NoResolve.list": {
       "ip_versions": {
-        "4": 7958,
-        "6": 11777
+        "4": 7976,
+        "6": 11756
       },
-      "rules": 26584,
-      "sha256": "655d254db56d708a3a455065b88d90954b0de0c48575977f22574fd887a9a36e",
+      "rules": 26581,
+      "sha256": "70f1e24030c4d36992198290d655cac6a456a8557b98a6185091efd27075b95b",
       "types": {
         "DOMAIN": 44,
         "DOMAIN-SUFFIX": 6805,
-        "IP-CIDR": 19735
+        "IP-CIDR": 19732
       }
     },
     "China/China.list": {
       "ip_versions": {
-        "4": 7958,
-        "6": 11777
+        "4": 7976,
+        "6": 11756
       },
-      "rules": 26584,
-      "sha256": "941f134e138a31d1124eea12141c959febfb2d9ebfd3948954b8a52a699fdbd3",
+      "rules": 26581,
+      "sha256": "a21180c3c7085b5fc1a03286abc6e46beb4b323fc9683257114fd4496598f51f",
       "types": {
         "DOMAIN": 44,
         "DOMAIN-SUFFIX": 6805,
-        "IP-CIDR": 19735
+        "IP-CIDR": 19732
       }
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
       "ip_versions": {
-        "4": 7958,
-        "6": 11777
+        "4": 7976,
+        "6": 11756
       },
-      "rules": 19735,
-      "sha256": "fdf5915b6dcd9d165de19b77ed5b0b7c016cf6a69df4cb72a77b9460a7a2d9e3",
+      "rules": 19732,
+      "sha256": "876d279a3ba1eb14cb68be2d28c267c8a0cd1f8c18588121a5c6d519258af632",
       "types": {
-        "IP-CIDR": 19735
+        "IP-CIDR": 19732
       }
     },
     "China/Sources/China-GeoIP.list": {
       "ip_versions": {
-        "4": 7958,
-        "6": 11777
+        "4": 7976,
+        "6": 11756
       },
-      "rules": 19735,
-      "sha256": "60439155278fc7819a3946a877becdd5acb62341004cbb7ca80109730294e9d8",
+      "rules": 19732,
+      "sha256": "8b884b49525410629dcc99c41061934bbe0ce3d2638b444814fa07b382c1167c",
       "types": {
-        "IP-CIDR": 19735
+        "IP-CIDR": 19732
       }
     },
     "China/Sources/China-v2fly-Domain.list": {
@@ -232,48 +232,48 @@
     },
     "OpenAI/OpenAI-NoResolve.list": {
       "ip_versions": {
-        "4": 862
+        "4": 863
       },
-      "rules": 903,
-      "sha256": "872a628534bb764377f61d837ce1fb02bab0c716aea46266e09a8e1e94e2860a",
+      "rules": 904,
+      "sha256": "96e95317f2acf186ce6d22538172b3e4e535b20ba298209c2a8c434f4e0ea09c",
       "types": {
         "DOMAIN": 19,
         "DOMAIN-SUFFIX": 16,
         "DOMAIN-WILDCARD": 6,
-        "IP-CIDR": 862
+        "IP-CIDR": 863
       }
     },
     "OpenAI/OpenAI.list": {
       "ip_versions": {
-        "4": 862
+        "4": 863
       },
-      "rules": 903,
-      "sha256": "00826c075532db0e000ba4d79cac41e1e562e98bcb1a1e91a7057b39fc984f7f",
+      "rules": 904,
+      "sha256": "67fe099e4d0b61d3c2483964b6acfb3efa1e92d463f06625482aeeb237365741",
       "types": {
         "DOMAIN": 19,
         "DOMAIN-SUFFIX": 16,
         "DOMAIN-WILDCARD": 6,
-        "IP-CIDR": 862
+        "IP-CIDR": 863
       }
     },
     "OpenAI/Sources/OpenAI-ASN-IP-NoResolve.list": {
       "ip_versions": {
-        "4": 3
+        "4": 4
       },
-      "rules": 3,
-      "sha256": "7d5a5d1e29980a67e449b397652a7963546959c57a987f428a11b45a298db2e2",
+      "rules": 4,
+      "sha256": "d9a0aee30697a20042bd3e813879711e078478623325193285c808642f7448f7",
       "types": {
-        "IP-CIDR": 3
+        "IP-CIDR": 4
       }
     },
     "OpenAI/Sources/OpenAI-ASN-IP.list": {
       "ip_versions": {
-        "4": 3
+        "4": 4
       },
-      "rules": 3,
-      "sha256": "0667a67575bb415c56d64b3da3a9b3cab604ae0b51a1646d2fe2d452b76a772d",
+      "rules": 4,
+      "sha256": "104575a4fbee971a912534c04f45b3cf2bd225d04862db779147ee3bc839bb59",
       "types": {
-        "IP-CIDR": 3
+        "IP-CIDR": 4
       }
     },
     "OpenAI/Sources/OpenAI-Official-Domain.list": {
