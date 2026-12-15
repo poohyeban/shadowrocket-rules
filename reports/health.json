@@ -51,10 +51,10 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 200607,
-      "sha256": "552f6f8c722fc49586ca5d4ae91f8c3f2651e95a20fd1ce665c6e9584252dd28",
+      "rules": 205060,
+      "sha256": "cb350f91139a00561e9ac475da547d0e5e1c9d69b52db881dd5b410a7fbedd7c",
       "types": {
-        "DOMAIN-SUFFIX": 200607
+        "DOMAIN-SUFFIX": 205060
       }
     },
     "China/China-NoResolve.list": {
@@ -62,11 +62,11 @@
         "4": 7976,
         "6": 11756
       },
-      "rules": 26581,
-      "sha256": "70f1e24030c4d36992198290d655cac6a456a8557b98a6185091efd27075b95b",
+      "rules": 26580,
+      "sha256": "10ef0aa07e43909acaebd7462fcc43babce09250f4c19edfb38ec4dec460e7c5",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6805,
+        "DOMAIN-SUFFIX": 6804,
         "IP-CIDR": 19732
       }
     },
@@ -75,11 +75,11 @@
         "4": 7976,
         "6": 11756
       },
-      "rules": 26581,
-      "sha256": "a21180c3c7085b5fc1a03286abc6e46beb4b323fc9683257114fd4496598f51f",
+      "rules": 26580,
+      "sha256": "2755c5e0a036b8f0b8ac733b75645a0ca03bfb5b6a27f48a320fe590fb00bc96",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6805,
+        "DOMAIN-SUFFIX": 6804,
         "IP-CIDR": 19732
       }
     },
@@ -107,11 +107,11 @@
     },
     "China/Sources/China-v2fly-Domain.list": {
       "ip_versions": {},
-      "rules": 6849,
-      "sha256": "afef051153fc1f0b373379c2ec5173e1b94ddcdd01dc7f71c45de41aed8e61b7",
+      "rules": 6848,
+      "sha256": "4cb35c882186d344af3cfebce0b198103140b8c1b29c90c748da1c7dd82eafb3",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6805
+        "DOMAIN-SUFFIX": 6804
       }
     },
     "Claude/Claude-NoResolve.list": {
@@ -199,11 +199,11 @@
     },
     "Google/Google.list": {
       "ip_versions": {},
-      "rules": 1131,
-      "sha256": "051254504800cc646200ad5e8a35db566d6d53bb853eadec37c994a40e044748",
+      "rules": 1134,
+      "sha256": "823bf42be1bfdd8bb5b76b6c349ee0dfa27e35e59cf6e20ce125edf1bd5f2a95",
       "types": {
         "DOMAIN": 245,
-        "DOMAIN-SUFFIX": 886
+        "DOMAIN-SUFFIX": 889
       }
     },
     "Instagram/Instagram.list": {
