@@ -51,67 +51,67 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 205380,
-      "sha256": "f469f560cdff0415f53cb637bc0d1b5f04abd4209e2d4cad6b10966b65783bfe",
+      "rules": 205599,
+      "sha256": "884370166c5b771d8af71e5cb4c4e38c809f116d1b56aa531e2f7053658e88e6",
       "types": {
-        "DOMAIN-SUFFIX": 205380
+        "DOMAIN-SUFFIX": 205599
       }
     },
     "China/China-NoResolve.list": {
       "ip_versions": {
-        "4": 7976,
-        "6": 11756
+        "4": 7963,
+        "6": 11745
       },
-      "rules": 26580,
-      "sha256": "10ef0aa07e43909acaebd7462fcc43babce09250f4c19edfb38ec4dec460e7c5",
+      "rules": 26559,
+      "sha256": "20f5727dfcbc3a9335afe1b29b2ff345c300dce5be8aacb229d20aa3bc85706f",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6804,
-        "IP-CIDR": 19732
+        "DOMAIN-SUFFIX": 6807,
+        "IP-CIDR": 19708
       }
     },
     "China/China.list": {
       "ip_versions": {
-        "4": 7976,
-        "6": 11756
+        "4": 7963,
+        "6": 11745
       },
-      "rules": 26580,
-      "sha256": "2755c5e0a036b8f0b8ac733b75645a0ca03bfb5b6a27f48a320fe590fb00bc96",
+      "rules": 26559,
+      "sha256": "d2be5fd8360951adc0496d00e11dd7ebbc294cb445e8c204ee9b83e617749c39",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6804,
-        "IP-CIDR": 19732
+        "DOMAIN-SUFFIX": 6807,
+        "IP-CIDR": 19708
       }
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
       "ip_versions": {
-        "4": 7976,
-        "6": 11756
+        "4": 7963,
+        "6": 11745
       },
-      "rules": 19732,
-      "sha256": "876d279a3ba1eb14cb68be2d28c267c8a0cd1f8c18588121a5c6d519258af632",
+      "rules": 19708,
+      "sha256": "74b36a0b453fa522e9c3e15798d6d6408da805318615c892487075e520aa388b",
       "types": {
-        "IP-CIDR": 19732
+        "IP-CIDR": 19708
       }
     },
     "China/Sources/China-GeoIP.list": {
       "ip_versions": {
-        "4": 7976,
-        "6": 11756
+        "4": 7963,
+        "6": 11745
       },
-      "rules": 19732,
-      "sha256": "8b884b49525410629dcc99c41061934bbe0ce3d2638b444814fa07b382c1167c",
+      "rules": 19708,
+      "sha256": "021354488cb8d47f2cb1e7aad6ee85e5123591f2a258576581fedb078623b084",
       "types": {
-        "IP-CIDR": 19732
+        "IP-CIDR": 19708
       }
     },
     "China/Sources/China-v2fly-Domain.list": {
       "ip_versions": {},
-      "rules": 6848,
-      "sha256": "4cb35c882186d344af3cfebce0b198103140b8c1b29c90c748da1c7dd82eafb3",
+      "rules": 6851,
+      "sha256": "39fdcbc516806449e1e26b14476bed07268366eb809204ab937513c1aedeee72",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6804
+        "DOMAIN-SUFFIX": 6807
       }
     },
     "Claude/Claude-NoResolve.list": {
@@ -234,11 +234,11 @@
       "ip_versions": {
         "4": 863
       },
-      "rules": 904,
-      "sha256": "96e95317f2acf186ce6d22538172b3e4e535b20ba298209c2a8c434f4e0ea09c",
+      "rules": 905,
+      "sha256": "10251fd2ef665d8633305cec2517027e4b4bcede6ffe503d3375db88d8ebf693",
       "types": {
         "DOMAIN": 19,
-        "DOMAIN-SUFFIX": 16,
+        "DOMAIN-SUFFIX": 17,
         "DOMAIN-WILDCARD": 6,
         "IP-CIDR": 863
       }
@@ -247,11 +247,11 @@
       "ip_versions": {
         "4": 863
       },
-      "rules": 904,
-      "sha256": "67fe099e4d0b61d3c2483964b6acfb3efa1e92d463f06625482aeeb237365741",
+      "rules": 905,
+      "sha256": "37a7e4e628d184e46b6c2c4370252a2a0b6c8a7ad4bde65ca277ba0fbbada707",
       "types": {
         "DOMAIN": 19,
-        "DOMAIN-SUFFIX": 16,
+        "DOMAIN-SUFFIX": 17,
         "DOMAIN-WILDCARD": 6,
         "IP-CIDR": 863
       }
@@ -307,11 +307,11 @@
     },
     "OpenAI/Sources/OpenAI-v2fly.list": {
       "ip_versions": {},
-      "rules": 28,
-      "sha256": "a827fcc5c0221a37a60b19d6755c67fcf10db853b334fd8e274e051ee43ceddf",
+      "rules": 29,
+      "sha256": "c1e2080167649a4c324e365c4b9a6136050e2418901f0e3ac7d9ac03744edcea",
       "types": {
         "DOMAIN": 12,
-        "DOMAIN-SUFFIX": 16
+        "DOMAIN-SUFFIX": 17
       }
     },
     "WhatsApp/Sources/WhatsApp-Sukka.list": {

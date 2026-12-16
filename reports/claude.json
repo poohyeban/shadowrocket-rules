@@ -3,7 +3,7 @@
     "399358": 3
   },
   "asn_source": {
-    "sha256": "51dbd906de8e462645d4212176855d04af840f092030261e62341ca2194baae2",
+    "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
     "target_asns": [
       399358
     ],
@@ -21,9 +21,9 @@
   "skipped": [],
   "sources": {
     "anthropic": {
-      "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+      "commit": "345470dac5b0f053cfa7733a93a8fc5858baed67",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/anthropic"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/345470dac5b0f053cfa7733a93a8fc5858baed67/data/anthropic"
     }
   }
 }
