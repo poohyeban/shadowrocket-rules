@@ -650,7 +650,7 @@ IP-CIDR,40.74.72.150/32,no-resolve
 IP-CIDR,40.75.170.15/32,no-resolve
 IP-CIDR,40.80.93.99/32,no-resolve
 IP-CIDR,48.101.196.0/22,no-resolve
-IP-CIDR,48.101.200.0/23,no-resolve
+IP-CIDR,48.101.200.0/22,no-resolve
 IP-CIDR,48.101.204.0/23,no-resolve
 IP-CIDR,48.193.40.95/32,no-resolve
 IP-CIDR,48.193.41.10/32,no-resolve

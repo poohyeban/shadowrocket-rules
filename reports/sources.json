@@ -10,18 +10,18 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 5097623,
-      "sha256": "c7dc6e49f1995b76aba50a21219be471248d67c68078ba3587263c405b98a5f5",
+      "bytes": 5103954,
+      "sha256": "6af2b789b371aefaa3c6331889373e77cf34006fb74dd36a73d457af5eb512a7",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-22T02:12:35.673Z"
+        "! Last modified: 2026-12-22T20:09:08.142Z"
       ]
     },
     "asn-database": {
-      "build_time": "2026-12-18T08:15:40+00:00",
-      "bytes": 9102372,
+      "build_time": "2026-12-21T08:15:44+00:00",
+      "bytes": 9090977,
       "database_type": "GeoLite2-ASN",
-      "sha256": "db30ca4668ceedfa6801c8df1423a28d85426c6f11fbf5fda92cbfdcf12308c7",
+      "sha256": "f406b8f3273f39cb53432309a71d2ca1d8ca77d981720f944733b37f321459b3",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "chatgpt-voice": {
