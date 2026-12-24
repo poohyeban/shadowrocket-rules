@@ -51,10 +51,10 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 207843,
-      "sha256": "932fbf84c40fe256f61c0f5c00c76805bb1631b442417b95829ec841c386abe0",
+      "rules": 208153,
+      "sha256": "5d6ed2c7fe811f7381e5b80e35395ef7539cadac09a50f32e749ec3e7580a5c4",
       "types": {
-        "DOMAIN-SUFFIX": 207843
+        "DOMAIN-SUFFIX": 208153
       }
     },
     "China/China-NoResolve.list": {
@@ -199,11 +199,11 @@
     },
     "Google/Google.list": {
       "ip_versions": {},
-      "rules": 1134,
-      "sha256": "823bf42be1bfdd8bb5b76b6c349ee0dfa27e35e59cf6e20ce125edf1bd5f2a95",
+      "rules": 1137,
+      "sha256": "63b19bcc889c3d2fbec0618eee694b729d70d00061623bd9214144c0ca782944",
       "types": {
-        "DOMAIN": 245,
-        "DOMAIN-SUFFIX": 889
+        "DOMAIN": 254,
+        "DOMAIN-SUFFIX": 883
       }
     },
     "Instagram/Instagram.list": {
