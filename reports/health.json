@@ -51,67 +51,67 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 208212,
-      "sha256": "a7145c8cffb90c3d32f4b39851e821053e0635cebeead078844b177f71c4437e",
+      "rules": 207734,
+      "sha256": "d6179394f9067f28206e289f2dcd8785ff75f4659d9c816d90b35df253d56191",
       "types": {
-        "DOMAIN-SUFFIX": 208212
+        "DOMAIN-SUFFIX": 207734
       }
     },
     "China/China-NoResolve.list": {
       "ip_versions": {
-        "4": 7930,
-        "6": 11990
+        "4": 7964,
+        "6": 12001
       },
-      "rules": 26775,
-      "sha256": "f843c83f800c1f7f2b8cf7aa3dd39c8aaf6bb1009435721dd737659bfce71cff",
+      "rules": 26822,
+      "sha256": "30bffcd5f6888a75536c6e28340d76a924a3c9d73ca3a105675f6978540e587f",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6811,
-        "IP-CIDR": 19920
+        "DOMAIN-SUFFIX": 6813,
+        "IP-CIDR": 19965
       }
     },
     "China/China.list": {
       "ip_versions": {
-        "4": 7930,
-        "6": 11990
+        "4": 7964,
+        "6": 12001
       },
-      "rules": 26775,
-      "sha256": "c10f48c25569649ccf3860deab100c391b0fddc320d1a6d26d42230ea14a327f",
+      "rules": 26822,
+      "sha256": "ed11bcb297b02e1d197bc5e50b8b78a5095639f3bf112d69c0fedd816eb8c9dd",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6811,
-        "IP-CIDR": 19920
+        "DOMAIN-SUFFIX": 6813,
+        "IP-CIDR": 19965
       }
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
       "ip_versions": {
-        "4": 7930,
-        "6": 11990
+        "4": 7964,
+        "6": 12001
       },
-      "rules": 19920,
-      "sha256": "c5c08b74abc2edb6d314a6eceb3dd7b6e5ed8c212d4b55625bdc685a0bcb27e7",
+      "rules": 19965,
+      "sha256": "c6df2c3f9ca034c5c8743fc14ceb11f4494908eeeb9a3bb9c2db66ff72317e6f",
       "types": {
-        "IP-CIDR": 19920
+        "IP-CIDR": 19965
       }
     },
     "China/Sources/China-GeoIP.list": {
       "ip_versions": {
-        "4": 7930,
-        "6": 11990
+        "4": 7964,
+        "6": 12001
       },
-      "rules": 19920,
-      "sha256": "dea870f8ed4ac4db4f408225c564835975965a91d72e84cd1bb3c1a03cf46e3e",
+      "rules": 19965,
+      "sha256": "cd580780e424b191e103a9c658b300716c73a022e2148cb274529a073499da17",
       "types": {
-        "IP-CIDR": 19920
+        "IP-CIDR": 19965
       }
     },
     "China/Sources/China-v2fly-Domain.list": {
       "ip_versions": {},
-      "rules": 6855,
-      "sha256": "91ebbd5b3a64c589fb67cab4c73020fc1ac3b4307281474d74f186fa9b4545a4",
+      "rules": 6857,
+      "sha256": "c68b4b51f0a09fb5f38fbc98a6edffdbda60e6749a3215abc7b4fa229f36a64a",
       "types": {
         "DOMAIN": 44,
-        "DOMAIN-SUFFIX": 6811
+        "DOMAIN-SUFFIX": 6813
       }
     },
     "Claude/Claude-NoResolve.list": {
