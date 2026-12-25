@@ -10,11 +10,11 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 5114435,
-      "sha256": "f9d8067b57759d4b938b73777bfe1822649372447226a463c71ddd59c2d46019",
+      "bytes": 5115760,
+      "sha256": "024465cbd6e9b6a26111158e6b23efa29946152e620e16025acb4a9b5169fb6b",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-24T20:08:51.869Z"
+        "! Last modified: 2026-12-25T00:22:41.018Z"
       ]
     },
     "asn-database": {
