@@ -52,14 +52,14 @@
   "review_sha256": "36dbaced73c24886823f973acf52faeb7d2291ce90763810c4e1dc73de7b39be",
   "sources": {
     "facebook": {
-      "commit": "5343d81a067f804973486eb9986977b298959363",
+      "commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5343d81a067f804973486eb9986977b298959363/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/facebook"
     },
     "instagram": {
-      "commit": "5343d81a067f804973486eb9986977b298959363",
+      "commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5343d81a067f804973486eb9986977b298959363/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/instagram"
     },
     "sukka": {
       "commit": "694b5277df975b15c502479241c5eaaf30f05860",
@@ -67,9 +67,9 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/694b5277df975b15c502479241c5eaaf30f05860/Source/non_ip/global.conf"
     },
     "whatsapp": {
-      "commit": "5343d81a067f804973486eb9986977b298959363",
+      "commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5343d81a067f804973486eb9986977b298959363/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data/whatsapp"
     }
   },
   "sukka_selection": {

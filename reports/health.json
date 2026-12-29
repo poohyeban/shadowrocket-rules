@@ -51,10 +51,10 @@
   "files": {
     "AdGuard/Ad-Domain.list": {
       "ip_versions": {},
-      "rules": 211035,
-      "sha256": "69cf187a91114ae4412774ef260123805b119f97f4240a0319cb14e4e9273579",
+      "rules": 211074,
+      "sha256": "5ebf0ffc1ec8096a1d4fff0f9fbd93ad84a8165e7431cc8fa51c405992cd0eb3",
       "types": {
-        "DOMAIN-SUFFIX": 211035
+        "DOMAIN-SUFFIX": 211074
       }
     },
     "China/China-NoResolve.list": {

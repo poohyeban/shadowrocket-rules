@@ -37,8 +37,8 @@
     }
   ],
   "source": {
-    "bytes": 630892,
-    "sha256": "5fb81d7aaba620388a4b4a063ec4d20e22dbc2943a077c66490de22916294be0",
+    "bytes": 631600,
+    "sha256": "58f513cc181fa0f9125740b7f7ddef06e24336d68f0a1b95ef6de10fd589ed89",
     "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
   }
 }
