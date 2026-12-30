@@ -10,11 +10,11 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 5188992,
-      "sha256": "f597de758f26c969be8bff72ed2605afdfee516cf4a34c52d231cf59b6c6fe4d",
+      "bytes": 5196117,
+      "sha256": "4cbbaae76a2f6453050ee43bb0886f29bcdd45f9004d8ef90639bcdfa8141ca1",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2026-12-30T02:11:40.344Z"
+        "! Last modified: 2026-12-30T22:07:46.433Z"
       ]
     },
     "asn-database": {
@@ -38,44 +38,44 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "china-domains": {
-      "bytes": 143509,
-      "sha256": "2aee1b0685b2be0f9dd788fea987290fd907aea01b446fa9ec7a4412b74f6729",
+      "bytes": 143551,
+      "sha256": "1919857d720dd62ebd3b041674f41ce0630c2bf639bfd6ccd4669cd5a435e7e8",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "claude-anthropic": {
       "bytes": 494,
-      "commit": "a2754c673baeab51b8a9a18f332b9cf0051536e2",
+      "commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a2754c673baeab51b8a9a18f332b9cf0051536e2/data/anthropic"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eb1a975c2602c0a031879c6754dd9b9fcaf99106/data/anthropic"
     },
     "google-domains": {
-      "bytes": 632383,
-      "sha256": "2b4bb983d9aef35d9eac1a72df93df9da614b3ffb2b741d1c2047c7baa59d314",
+      "bytes": 632588,
+      "sha256": "97f6f400da1b73886bcbee43c70a8b2147e7eba154e7f6a2552165ab46fda099",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "meta-facebook": {
       "bytes": 6391,
-      "commit": "a2754c673baeab51b8a9a18f332b9cf0051536e2",
+      "commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a2754c673baeab51b8a9a18f332b9cf0051536e2/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eb1a975c2602c0a031879c6754dd9b9fcaf99106/data/facebook"
     },
     "meta-instagram": {
       "bytes": 1326,
-      "commit": "a2754c673baeab51b8a9a18f332b9cf0051536e2",
+      "commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a2754c673baeab51b8a9a18f332b9cf0051536e2/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eb1a975c2602c0a031879c6754dd9b9fcaf99106/data/instagram"
     },
     "meta-sukka": {
       "bytes": 34723,
-      "commit": "694b5277df975b15c502479241c5eaaf30f05860",
+      "commit": "00fe0f873233e43ff445dcb42ec1784f137307f9",
       "sha256": "25a95bdb064db8db689e4b7e816d2b92ed01fa535a2fc686d9f27f26255e312e",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/694b5277df975b15c502479241c5eaaf30f05860/Source/non_ip/global.conf"
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/00fe0f873233e43ff445dcb42ec1784f137307f9/Source/non_ip/global.conf"
     },
     "meta-whatsapp": {
       "bytes": 303,
-      "commit": "a2754c673baeab51b8a9a18f332b9cf0051536e2",
+      "commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a2754c673baeab51b8a9a18f332b9cf0051536e2/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eb1a975c2602c0a031879c6754dd9b9fcaf99106/data/whatsapp"
     },
     "openai-domains": {
       "bytes": 906,
