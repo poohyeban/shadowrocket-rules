@@ -10,18 +10,18 @@
   "reviewed_openai_snapshot_sha256": "69615b1c5e6702c1cae9d05520faa0ac4c166b1b6ad2e452b68b7909cf2270fb",
   "sources": {
     "adguard": {
-      "bytes": 5206140,
-      "sha256": "0a0cea8d406e635bc69ce479bf0b51883badabf6ded48ea05e1da2e259a8dcbe",
+      "bytes": 5213835,
+      "sha256": "01f930c25c54e6df2184d646386980dfb09da4d78afee398c259addc53296fbe",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
       "version_headers": [
-        "! Last modified: 2027-01-01T00:24:17.580Z"
+        "! Last modified: 2027-01-01T22:07:22.765Z"
       ]
     },
     "asn-database": {
-      "build_time": "2026-12-30T08:15:16+00:00",
-      "bytes": 9099868,
+      "build_time": "2026-12-31T08:15:22+00:00",
+      "bytes": 9101648,
       "database_type": "GeoLite2-ASN",
-      "sha256": "8c2fab6845edd8486fbfa80f62b79a19b39277f66a315a9d9b8be5c6747f7a36",
+      "sha256": "373e90df6a6e55ccb991623a5a757b9478f2c337f961817dbf12cdf63af5828d",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "chatgpt-voice": {
@@ -44,38 +44,38 @@
     },
     "claude-anthropic": {
       "bytes": 494,
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a54b319844636541ebe75d7b0d35cf390cd631a6/data/anthropic"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/data/anthropic"
     },
     "google-domains": {
-      "bytes": 634472,
-      "sha256": "0044ec348315f342f3931cf07701103696b4b03cc60b52c12ff37aa67d8b7f33",
+      "bytes": 634519,
+      "sha256": "5328749f2bf57770232763031d9ad102a0c82bc1c6e7a5078b3938df23e33c86",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "meta-facebook": {
       "bytes": 6391,
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a54b319844636541ebe75d7b0d35cf390cd631a6/data/facebook"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/data/facebook"
     },
     "meta-instagram": {
       "bytes": 1326,
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a54b319844636541ebe75d7b0d35cf390cd631a6/data/instagram"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/data/instagram"
     },
     "meta-sukka": {
       "bytes": 34745,
-      "commit": "a4a5e43b54e804273ed3747055bef11e12bcaef2",
+      "commit": "8b9335a88c45a5e06550ea4317c19938286dfc24",
       "sha256": "cb1c5d01076ee870f9659b560c43a6687564419fd59d3014b6f54fba8ecd7284",
-      "url": "https://raw.githubusercontent.com/SukkaW/Surge/a4a5e43b54e804273ed3747055bef11e12bcaef2/Source/non_ip/global.conf"
+      "url": "https://raw.githubusercontent.com/SukkaW/Surge/8b9335a88c45a5e06550ea4317c19938286dfc24/Source/non_ip/global.conf"
     },
     "meta-whatsapp": {
       "bytes": 303,
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a54b319844636541ebe75d7b0d35cf390cd631a6/data/whatsapp"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/data/whatsapp"
     },
     "openai-domains": {
       "bytes": 906,
