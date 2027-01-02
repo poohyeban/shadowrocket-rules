@@ -21,9 +21,9 @@
   "skipped": [],
   "sources": {
     "anthropic": {
-      "commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
+      "commit": "5d526cdba0b04c91c4324bf258c25025ac2dbae7",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/6b562c47662274fd1c274e0ff6add469d31e3d14/data/anthropic"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/5d526cdba0b04c91c4324bf258c25025ac2dbae7/data/anthropic"
     }
   }
 }
